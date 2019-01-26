@@ -1,5 +1,7 @@
 ### Setup
 
+***
+
 `void init(AsyncWebServer& server);` 
 
 Takes a valid AsyncWebServer Instance and sets routes & Websocket for communication.
@@ -14,6 +16,7 @@ Disables Stats Page and Reboot on dashboard.
 
 ### Adding Cards
 
+***
 
 ##### Number Card
 
@@ -116,3 +119,62 @@ void addLineChart(const char* _id, const char* _name, String _x_axis_value[], in
 
 Adds a Line chart with custom String X Axis and Integer Y Axis.
 
+<br>
+
+### Updating Cards
+
+***
+
+##### Number Card
+
+`void updateNumberCard(const char* _id, int _value);`
+
+Update existing Number card with custom value.
+
+<br>
+
+##### Temperature Card
+
+`void updateTemperatureCard(const char* _id, int _value);`
+
+Update existing Temperature Card with custom value. 
+
+<br>
+
+##### Humidity Card
+
+`void updateHumidityCard(const char* _id, int _value);`
+
+Updating existing Humidity Card with custom value.
+
+<br>
+
+##### Status Card
+
+`void updateStatusCard(const char* _id, int _type);`
+
+Updating existing Status card with custom integer type.
+
+<br>
+
+`void updateStatusCard(const char* _id, bool _type);`
+
+Updating existing Status card with custom bool type.
+
+<br>
+
+##### Line Chart
+
+```
+void updateLineChart(const char* _id, int _x_axis_value[], int _x_axis_size, int _y_axis_value[], int _y_axis_size);
+```
+Update existing line chart with custom Integer X Axis and Y Axis.
+
+
+```
+void updateLineChart(const char* _id, String _x_axis_value[], int _x_axis_size, int _y_axis_value[], int _y_axis_size);
+```
+Updating existing line chart with custom String X Axis and Y Axis.
+
+
+<br>
