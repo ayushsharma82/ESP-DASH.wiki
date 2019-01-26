@@ -38,7 +38,7 @@ It has Status Card which can show different status of your code. Currently 4 typ
 It contains a tactile UI Button which can be used to provide some user input and make your code work according to that specific button's ID.
 <br>
 <br>
-<img src="https://github.com/ayushsharma82/ESP-DASH/blob/master/docs/img/buttonCard.gif" width="250px">
+<img src="https://github.com/ayushsharma82/ESP-DASH/blob/master/docs/img/buttonCard.png" width="250px">
 
 #### Line Charts
 Version 2 contains graphing support and Line chart is added for a good start. More graphs will be added with time.
