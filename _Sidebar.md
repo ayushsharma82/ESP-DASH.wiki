@@ -5,3 +5,7 @@
 [Features](https://github.com/ayushsharma82/ESP-DASH/wiki/Features)
 
 [Building Sketch](https://github.com/ayushsharma82/ESP-DASH/wiki/Building-Sketch)
+
+## Reference
+
+[Code Reference](https://github.com/ayushsharma82/ESP-DASH/wiki/Code-Reference)
