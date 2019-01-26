@@ -1,4 +1,4 @@
-Base Examples for using ESP-DASH. I highly suggest you to see the examples provided in Library to see how it works. It's pretty much self-explanatory. You basically create a AsyncWebServer Instance and pass it to ESPDash (`ESPDash.init();`) for further handling. 
+I highly suggest you to see the examples provided in Library to see how it works. It's pretty much self-explanatory. You basically create a AsyncWebServer Instance and pass it to ESPDash (`ESPDash.init();`) for further handling. 
 
 #### For ESP8266:
 ```
