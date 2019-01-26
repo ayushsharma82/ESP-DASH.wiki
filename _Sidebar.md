@@ -3,3 +3,5 @@
 [Getting Started](https://github.com/ayushsharma82/ESP-DASH/wiki/Getting-Started)
 
 [Features](https://github.com/ayushsharma82/ESP-DASH/wiki/Features)
+
+[Building Sketch](https://github.com/ayushsharma82/ESP-DASH/wiki/Building-Sketch)
