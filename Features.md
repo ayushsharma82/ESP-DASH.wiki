@@ -21,7 +21,8 @@ It contains a tactile UI Button which can be used to provide some user input and
 
 
 #### Number Cards
-Library has 
+Library has a Number Card to display integer values.
+
 
 #### Line Charts
-
+Version 2 contains graphing support and Line chart is added for a good start. More graphs will be added with time.
