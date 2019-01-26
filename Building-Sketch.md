@@ -136,7 +136,7 @@ All Cards have `ID` and `NAME` fields. You should make sure that ID of every Car
 * x_axis -> Can be a String or Integer Array -> Size (length of Array) should be same as of Y Axis
 * x_axis_size -> Length of x_axis Array
 * y_axis_name -> Name of Y Axis Data
-* y_axis -> Integer Only Array for Y Axis on Line Chart
+* y_axis -> Integer Only Array for Y Axis on Line Chart -> Size (length of Array) should be same as of X Axis
 * y_axis_size -> Size of y_axis array
 
 <br>
