@@ -1,6 +1,6 @@
 ## What can ESP-DASH do?
 
-With V2 of ESP-DASH, The focus of library was shifted from 'being in control of everything' to a 'UI only' Library, which means that ESP-DASH now doesn't control WiFi and Updates of your microcontroller. It can now provide:
+With V2 of ESP-DASH, The focus of library was shifted from 'being in control of everything' to a 'UI only' Library, which means that ESP-DASH now doesn't control WiFi and OTA Updates for your microcontroller. It can now provide:
 
 #### Real-time Updates
 Whenever you change value of any card on your microcontroller via `ESPDash.update****()` command, It sends a update event to all dashboards connected to it via Websocket. Which in return updates relevant card in real-time.
