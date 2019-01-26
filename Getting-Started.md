@@ -1,4 +1,4 @@
-![](https://github.com/ayushsharma82/ESP-DASH/raw/master/docs/logo-left.svg)
+![](https://github.com/ayushsharma82/ESP-DASH/raw/master/docs/img/logo-left.svg)
 
 <br>
 
