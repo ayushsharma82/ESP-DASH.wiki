@@ -14,6 +14,12 @@ Disables Stats Page and Reboot on dashboard.
 
 <br>
 
+`void attachButtonClick(DashButtonHandler handler)`
+
+Attach Button Click to a function in user's code.
+
+<br>
+
 ### Adding Cards
 
 ***
