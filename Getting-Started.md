@@ -26,8 +26,8 @@ Download the [Repository](https://github.com/ayushsharma82/ESP-DASH/archive/mast
 
 ## Dependancies
 This Library is dependent on the following libraries to function properly.
-  - [ESPAsyncTCP]() (V1.0.3)
-  - [AsyncTCP]() (V1.2.0)
-  - [ESPAsyncWebServer]() (V1.2.0)
+  - [ESPAsyncTCP](https://github.com/me-no-dev/ESPAsyncTCP) (V1.0.3)
+  - [AsyncTCP](https://github.com/me-no-dev/AsyncTCP) (V1.2.0)
+  - [ESPAsyncWebServer](https://github.com/me-no-dev/ESPAsyncWebServer) (V1.2.0)
   - [ArduinoJson](https://github.com/bblanchon/ArduinoJson) (V6.7.0)
 
