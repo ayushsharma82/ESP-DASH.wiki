@@ -1,8 +1,3 @@
-<br>
-<br>
-
-## Base Examples
-
 Base Examples for using ESP-DASH. I highly suggest you to see the examples provided in Library to see how it works. It's pretty much self-explanatory. You basically create a AsyncWebServer Instance and pass it to ESPDash (`ESPDash.init();`) for further handling. 
 
 #### For ESP8266:
@@ -82,7 +77,7 @@ void loop() {
 
 <br>
 
-## How to add Cards?
+## How to add Cards:
 
 All Cards have `ID` and `NAME` fields. You should make sure that ID of every Card is unique and you should also store the ID to call future methods.
 
