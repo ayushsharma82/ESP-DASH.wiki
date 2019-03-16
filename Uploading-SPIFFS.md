@@ -14,6 +14,5 @@ Before you upload any sketch containing ESP-DASH Library, Please upload the SPIF
 1. Install https://github.com/me-no-dev/arduino-esp32fs-plugin/releases/
 2. Restart Arduino IDE
 3. Open this "ESP32_SPIFFS_UPLOAD" and connect your ESP32 to PC
-4. Click Tools -> Flash Size: -> Select "4M (3M SPIFFS)" -- (Your Flash Chip size depends on your menufacturer of your module. Please check the flash chip size and select the relevant option according to your Module.)
-5. Click - Tools -> ESP32 Sketch Data Upload
-6. Finish. You need to upload spiffs for the first time. ( or when you erase SPIFFS again ) 
+4. Click - Tools -> ESP32 Sketch Data Upload
+5. Finish. You need to upload spiffs for the first time. ( or when you erase SPIFFS again ) 
